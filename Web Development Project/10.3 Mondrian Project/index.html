@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mondrian Project</title>
+  <style>
+    /* 
+    Write your CSS here 
+    Gap Colour: #000
+    White: #F0F1EC
+    Red: #E72F24
+    Black: #232629
+    Blue: #004592
+    Yellow: #F9D01E
+
+    For dimensions, see dimensions.png image.
+    HINT: Remember you can't change the properties of grid lines.
+    But grid lines are transparent!
+    */
+    .contrainer{
+      width: 748px;
+      height: 748px;
+      display: grid;
+      grid-template-columns: 320px 198px 153px 50px;
+      grid-template-rows: 414px 130px 155px 22px;
+      gap: 9px;
+      background-color: #000;
+    }
+    #one{
+      background-color: #E72F24;
+    }
+
+    #two{
+      background-color: #F0F1EC;
+      grid-area: 1/2/2/5;
+    }
+
+    #three{
+      background-color: #F0F1EC;
+      grid-area: 2/1/4/2;
+    }
+    #four{
+      background-color: #F0F1EC;
+      grid-area: 2/2/4/4;
+    }
+
+    #five{
+      background-color: #004592;
+      border-bottom: 10px solid  #000;
+      grid-area: 2/4/3/5;
+    }
+
+    #sick{
+      background-color: #F0F1EC;
+      grid-area: 3/4/5/5;
+    }
+
+    #seven{
+      background-color: #F9D01E;
+      order: 2;
+    }
+
+    #eight{
+      background-color: #232629;
+      order: 3;
+    }
+
+    #nine{
+      background-color: #F0F1EC;
+      order: 1;
+    }
+
+    body{
+      display: flex;
+      justify-content: center;
+      align-items: center; 
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Write your HTML here -->
+   <div class="contrainer">
+    <div id="one"></div>
+    <div id="two"></div>
+    <div id="three"></div>
+    <div id="four"></div>
+    <div id="five"></div>
+    <div id="sick"></div>
+    <div id="seven"></div>
+    <div id="eight"></div>
+    <div id="nine"></div>
+   </div>
+</body>
+
+</html>
